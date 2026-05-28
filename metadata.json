@@ -1,0 +1,6 @@
+{
+  "name": "NetFlix",
+  "description": "A high-fidelity Netflix clone featuring profile switching, movie categorization, search, watchlist management, and an interactive video streaming media player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
